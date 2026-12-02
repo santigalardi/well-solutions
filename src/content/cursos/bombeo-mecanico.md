@@ -17,7 +17,7 @@ temario:
   - Resolución de problemas
 duracion: A tu ritmo · online
 precio:
-  ars: 150000
+  ars: 155000
   usd: 93
 orden: 2
 publicado: false
